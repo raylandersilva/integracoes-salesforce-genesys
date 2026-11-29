@@ -16,6 +16,10 @@ Automações que levam dados de sistemas corporativos para onde a operação pre
 
 **Outros RPAs**: abertura de chamados em massa no portal de serviços (a planilha recebe de volta o número gerado) e gerador de cartas em Word com saída em PDF, distribuído como .exe.
 
+## Vitrines individuais
+
+[omd-interacoes](https://github.com/raylandersilva/omd-interacoes) · [salesforce-interacoes-genesys](https://github.com/raylandersilva/salesforce-interacoes-genesys) · [bko-extrator-rpa](https://github.com/raylandersilva/bko-extrator-rpa)
+
 ## Fluxos
 
 ![Três integrações: Salesforce para dashboard, casos para interações no Genesys e portais com login único](imagens/integracoes.png)
